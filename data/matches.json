@@ -1,7 +1,7 @@
 {
   "method": "Case-insensitive substring match of each row's `becomes` value (plus any aliases in data/aliases.json) against posting titles only. Not a classifier. `distinct_roles` counts one per (company, title) and is the number worth quoting; `match_count` is the raw posting count, which boards inflate by listing a role once per location. Zero matches means these boards do not use the phrase, not that the role is absent.",
-  "snapshot_date": "2026-11-23",
-  "posting_count": 4872,
+  "snapshot_date": "2026-11-30",
+  "posting_count": 4848,
   "board_count": 19,
   "rows_with_matches": 16,
   "rows_unsearchable": 1,
@@ -17,8 +17,8 @@
         "forward deployed"
       ],
       "searchable": true,
-      "distinct_roles": 119,
-      "match_count": 189,
+      "distinct_roles": 122,
+      "match_count": 192,
       "companies": [
         "Anthropic",
         "Cursor",
@@ -33,11 +33,11 @@
         "Stripe"
       ],
       "by_segment": {
-        "ai_infra": 3,
-        "ai_product": 18,
+        "ai_infra": 4,
+        "ai_product": 17,
         "data_supplier": 11,
-        "enterprise": 111,
-        "lab": 46
+        "enterprise": 112,
+        "lab": 48
       },
       "examples": [
         {
@@ -191,7 +191,7 @@
           "company": "Anthropic",
           "segment": "lab",
           "title": "Applied AI Engineer, Enterprise",
-          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5390754008",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5390795008",
           "matched_term": "ai engineer",
           "first_seen": "2026-09-26"
         },
@@ -250,13 +250,13 @@
         "domain expert  legal"
       ],
       "searchable": true,
-      "distinct_roles": 26,
-      "match_count": 59,
+      "distinct_roles": 27,
+      "match_count": 63,
       "companies": [
         "Harvey"
       ],
       "by_segment": {
-        "ai_product": 59
+        "ai_product": 63
       },
       "examples": [
         {
@@ -355,14 +355,14 @@
       ],
       "searchable": true,
       "distinct_roles": 10,
-      "match_count": 14,
+      "match_count": 13,
       "companies": [
         "Decagon",
         "OpenAI",
         "Replit"
       ],
       "by_segment": {
-        "ai_product": 13,
+        "ai_product": 12,
         "lab": 1
       },
       "examples": [
@@ -882,45 +882,46 @@
       ]
     },
     {
-      "id": "legal-practice-innovation-director-of-ai",
-      "discipline": "Legal",
-      "layer": "Structural",
-      "was": "Practice innovation",
-      "becomes": "Director of AI",
+      "id": "the-firm-compliance-ai-assurance",
+      "discipline": "The firm",
+      "layer": "Decision",
+      "was": "Compliance",
+      "becomes": "AI assurance",
       "evidence_type": "Industry reporting",
       "terms": [
-        "director of ai",
-        "head of ai",
-        "ai counsel",
-        "legal operations  ai"
+        "ai assurance",
+        "ai governance",
+        "responsible ai",
+        "ai compliance",
+        "model risk"
       ],
       "searchable": true,
       "distinct_roles": 2,
       "match_count": 2,
       "companies": [
-        "Harvey",
-        "Stripe"
+        "Decagon",
+        "Scale AI"
       ],
       "by_segment": {
         "ai_product": 1,
-        "enterprise": 1
+        "data_supplier": 1
       },
       "examples": [
         {
-          "company": "Harvey",
+          "company": "Decagon",
           "segment": "ai_product",
-          "title": "Privacy and AI Counsel, EMEA",
-          "url": "https://jobs.ashbyhq.com/harvey/7ef2c12e-dd17-4d8c-a445-bd4ebf559484",
-          "matched_term": "ai counsel",
-          "first_seen": "2026-09-26"
+          "title": "Senior Counsel, Product, Privacy & AI Governance",
+          "url": "https://jobs.ashbyhq.com/decagon/8483bd2c-b277-4f2e-a6a8-0fe48264619f",
+          "matched_term": "ai governance",
+          "first_seen": "2026-11-30"
         },
         {
-          "company": "Stripe",
-          "segment": "enterprise",
-          "title": "Head of AI Startups, EMEA",
-          "url": "https://stripe.com/jobs/search?gh_jid=8299649",
-          "matched_term": "head of ai",
-          "first_seen": "2026-11-02"
+          "company": "Scale AI",
+          "segment": "data_supplier",
+          "title": "GenAI Compliance Operations & Programs Associate",
+          "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730306005",
+          "matched_term": "ai compliance",
+          "first_seen": "2026-09-26"
         }
       ]
     },
@@ -952,7 +953,7 @@
           "company": "Anthropic",
           "segment": "lab",
           "title": "Regional Research Economist, Economic Research",
-          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5231200008",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5231205008",
           "matched_term": "economist",
           "first_seen": "2026-09-26"
         },
@@ -1040,36 +1041,35 @@
       ]
     },
     {
-      "id": "the-firm-compliance-ai-assurance",
-      "discipline": "The firm",
-      "layer": "Decision",
-      "was": "Compliance",
-      "becomes": "AI assurance",
+      "id": "legal-practice-innovation-director-of-ai",
+      "discipline": "Legal",
+      "layer": "Structural",
+      "was": "Practice innovation",
+      "becomes": "Director of AI",
       "evidence_type": "Industry reporting",
       "terms": [
-        "ai assurance",
-        "ai governance",
-        "responsible ai",
-        "ai compliance",
-        "model risk"
+        "director of ai",
+        "head of ai",
+        "ai counsel",
+        "legal operations  ai"
       ],
       "searchable": true,
       "distinct_roles": 1,
       "match_count": 1,
       "companies": [
-        "Scale AI"
+        "Stripe"
       ],
       "by_segment": {
-        "data_supplier": 1
+        "enterprise": 1
       },
       "examples": [
         {
-          "company": "Scale AI",
-          "segment": "data_supplier",
-          "title": "GenAI Compliance Operations & Programs Associate",
-          "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730306005",
-          "matched_term": "ai compliance",
-          "first_seen": "2026-09-26"
+          "company": "Stripe",
+          "segment": "enterprise",
+          "title": "Head of AI Startups, EMEA",
+          "url": "https://stripe.com/jobs/search?gh_jid=8299649",
+          "matched_term": "head of ai",
+          "first_seen": "2026-11-02"
         }
       ]
     },
